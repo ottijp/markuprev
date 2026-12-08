@@ -18,7 +18,7 @@
     "electron:build:win": "yarn build && electron-builder --win --config",
     "electron:build:mac": "yarn build && electron-builder --mac --config",
     "electron:build:linux": "yarn build && electron-builder --linux --config",
-    "check-license": "license-checker --production --onlyAllow \"MIT;BSD-3-Clause;BSD-2-Clause;0BSD;ISC;Apache-2.0;Python-2.0;CC-BY-4.0;BlueOak-1.0.0\" --unknown --summary --excludePackages=\"@vue/compiler-sfc@2.7.16\"",
+    "check-license": "license-checker --onlyAllow \"MIT;BSD-3-Clause;BSD-2-Clause;0BSD;ISC;Apache-2.0;Python-2.0;CC-BY-4.0;BlueOak-1.0.0;CC0-1.0;WTFPL\" --unknown --summary --excludePackages=\"@vue/compiler-sfc@2.7.16;spdx-exceptions@2.5.0\"",
     "clean": "rm -rf out dist"
   },
   "main": "out/main/index.js",
